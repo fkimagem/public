@@ -876,7 +876,7 @@
 			"pins": ["CS", "MISO", "MOSI", "DC", "CLK", "RST"]
         },
         {
-            "connectionType": 0,
+            "connectionType": 2,
             "id": 14,
             "libModel": 1,
             "name": "ST7789 - 8bit",
