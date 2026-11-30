@@ -2,8 +2,8 @@
     "devboards": [
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 96.0,
+                "heightMm": 54.0
             },
             "defaultSize": {
                 "height": 480,
@@ -38,8 +38,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 96.0,
+                "heightMm": 54.0
             },
             "defaultSize": {
                 "height": 272,
@@ -71,8 +71,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 155.0,
+                "heightMm": 87.0
             },
             "defaultSize": {
                 "height": 480,
@@ -105,8 +105,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 34.0,
+                "heightMm": 34.0
             },
             "defaultSize": {
                 "height": 240,
@@ -138,8 +138,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 29.0,
+                "heightMm": 29.0
             },
             "defaultSize": {
                 "height": 128,
@@ -171,8 +171,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 29.0,
+                "heightMm": 29.0
             },
             "defaultSize": {
                 "height": 240,
@@ -203,8 +203,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 33.0,
+                "heightMm": 30.0
             },
             "defaultSize": {
                 "height": 160,
@@ -235,8 +235,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 41.0,
+                "heightMm": 33.0
             },
             "defaultSize": {
                 "height": 220,
@@ -268,8 +268,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 58.0,
+                "heightMm": 48.0
             },
             "defaultSize": {
                 "height": 320,
@@ -300,8 +300,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 42.0,
+                "heightMm": 30.0
             },
             "defaultSize": {
                 "height": 320,
@@ -396,8 +396,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 89.0,
+                "heightMm": 51.0
             },
             "defaultSize": {
                 "height": 480,
@@ -428,8 +428,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 89.0,
+                "heightMm": 51.0
             },
             "defaultSize": {
                 "height": 480,
@@ -460,8 +460,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 10.0,
+                "heightMm": 10.0
             },
             "defaultSize": {
                 "height": 320,
@@ -492,8 +492,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 30.0,
+                "heightMm": 20.0
             },
             "defaultSize": {
                 "height": 48,
@@ -524,8 +524,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 22.0,
+                "heightMm": 13.0
             },
             "defaultSize": {
                 "height": 32,
@@ -556,8 +556,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 60.0,
+                "heightMm": 60.0
             },
             "defaultSize": {
                 "height": 64,
@@ -588,8 +588,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 95.0,
+                "heightMm": 44.0
             },
             "defaultSize": {
                 "height": 480,
@@ -620,8 +620,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 10.0,
+                "heightMm": 10.0
             },
             "defaultSize": {
                 "height": 1280,
@@ -684,8 +684,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 155.0,
+                "heightMm": 87.0
             },
             "defaultSize": {
                 "height": 600,
@@ -716,8 +716,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 58.0,
+                "heightMm": 48.0
             },
             "defaultSize": {
                 "height": 320,
@@ -748,8 +748,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 89.0,
+                "heightMm": 51.0
             },
             "defaultSize": {
                 "height": 800,
@@ -780,8 +780,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 155.0,
+                "heightMm": 87.0
             },
             "defaultSize": {
                 "height": 1280,
@@ -812,8 +812,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 155.0,
+                "heightMm": 87.0
             },
             "defaultSize": {
                 "height": 600,
@@ -844,8 +844,8 @@
         },
         {
             "physicalSize": {
-                "widthMm": 75.0,
-                "heightMm": 50.0
+                "widthMm": 10.0,
+                "heightMm": 10.0
             },
             "defaultSize": {
                 "height": 240,
