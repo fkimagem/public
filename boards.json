@@ -873,6 +873,38 @@
 			"allowSDCard": true,
 			"defaultShareSPI": 0,
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2Fp4eye.png?alt=media&token=934b7d9f-7eca-4b2a-afc3-d4842889d11d"
+        },
+        {
+            "physicalSize": {
+                "widthMm": 58.0,
+                "heightMm": 48.0
+            },
+            "defaultSize": {
+                "height": 480,
+                "width": 320
+            },
+			"defaultTouch": {
+                "height": 480,
+                "width": 320
+            },
+            "fullName": "Guition 3.5in Touch resistive",
+            "id": 28,
+            "idDisplay": 21,
+            "idTouch": 2,
+			"idCamera": 0,
+			"isIPS": false,
+			"isBGR": false,
+			"invertColors": false,
+			"rotations": [{"swapXY": false,"invertX": false, "invertY": false}, {"swapXY": true,"invertX": false, "invertY": false},{"swapXY": false,"invertX": false, "invertY": false}, {"swapXY": true,"invertX": false, "invertY": false}],
+            "shortName": "Guition 3.5",
+            "tags": [
+                "ST7796", "XPT2046", "resistive", "guition"
+            ],
+			"defaultMCU": "ESP32_EMBEDDED",
+			"lockMCU": true,
+			"allowSDCard": true,
+			"defaultShareSPI": 1,
+            "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32WROOM_TFT_3-5_XPT2046_AMARELO.png?alt=media&token=953c9701-e080-42ed-9801-80b7b804e9c5"
         }
     ],
     "display": [
