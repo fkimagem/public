@@ -1,6 +1,8 @@
 {
     "devboards": [
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 96.0,
                 "heightMm": 54.0
@@ -47,6 +49,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32S3_TFT_4-3_GT911_AMARELO.png?alt=media&token=8794655d-22c9-4a65-a677-3bf6561552bb"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 96.0,
                 "heightMm": 54.0
@@ -92,6 +96,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32S3_TFT_4-3_XPT2046_AMARELO.png?alt=media&token=6b59243c-448b-48e3-86b6-a5f41b0f2546"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 155.0,
                 "heightMm": 87.0
@@ -138,6 +144,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32S3_TFT_7_GT911_AMARELO.png?alt=media&token=6d75ef16-d6a6-4121-ba45-01aa256a825f"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 34.0,
                 "heightMm": 34.0
@@ -182,6 +190,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_1-28_GC9A01.png?alt=media&token=dcb46a78-7c08-47d5-ab3d-ecad82359574"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 29.0,
                 "heightMm": 29.0
@@ -224,6 +234,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_1-44_ST7735.png?alt=media&token=a273f318-4aa5-4f95-b4a1-f5a1f5ef6b2e"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 29.0,
                 "heightMm": 29.0
@@ -267,6 +279,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_1-54_ST7789_Blue.png?alt=media&token=034c324e-4cd7-4256-80e4-7dba63a44aae"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 33.0,
                 "heightMm": 30.0
@@ -310,6 +324,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_1-8_ST7735.png?alt=media&token=7c7a9937-b25f-4a89-b8cb-f8236cb9aa9e"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 41.0,
                 "heightMm": 33.0
@@ -353,6 +369,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_2-2_ILI9225.png?alt=media&token=7fce4936-007b-4611-bd46-56502df2c451"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 58.0,
                 "heightMm": 48.0
@@ -398,6 +416,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_2-8_ILI9488_XPT2046.png?alt=media&token=f89c0c7e-ec19-4bc8-8396-8a2256650625"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 42.0,
                 "heightMm": 30.0
@@ -441,6 +461,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_2_ST7789_Blue.png?alt=media&token=738aed6b-c833-4b0e-a143-dcd07af2be42"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 75.0,
                 "heightMm": 50.0
@@ -487,6 +509,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_3-5_ILI9488_FT6236V_Capacitive.png?alt=media&token=f464d1f1-53ff-4f89-9590-f4f9ad8ce25d"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 75.0,
                 "heightMm": 50.0
@@ -531,6 +555,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_3-5_ILI9488_XPT2046.png?alt=media&token=009d89fd-e44d-4e67-8e54-4729606d1a40"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 78.0,
                 "heightMm": 49.0
@@ -579,6 +605,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_4_ILI9488_FT6336U_AMARELO.png?alt=media&token=2f834f18-9061-4fab-b32f-20cc041930a7"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 89.0,
                 "heightMm": 51.0
@@ -624,6 +652,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_4_ILI9488_XPT2046.png?alt=media&token=c0bf7779-db11-4714-a253-cccc88070db0"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 10.0,
                 "heightMm": 10.0
@@ -671,6 +701,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FLilygo_S3_ST7789.png?alt=media&token=b946aa57-a5ac-4bf5-836a-a29696fdb212"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 30.0,
                 "heightMm": 20.0
@@ -714,6 +746,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FNOKIA_PCD8544.png?alt=media&token=81280210-7948-4ee2-b24f-af719361f409"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 22.0,
                 "heightMm": 13.0
@@ -757,6 +791,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FOLED_0-96_SSD1306.png?alt=media&token=31b5b378-3fab-4e63-9627-6b530ab574c7"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 60.0,
                 "heightMm": 60.0
@@ -799,6 +835,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FGMG12864_ST7565R_SPI.png?alt=media&token=bdf6dc40-b626-4cb6-b42d-69a44b3afc90"
         },
         {
+            "useExpand": true,
+            "expandType": "CH422G",
             "physicalSize": {
                 "widthMm": 95.0,
                 "heightMm": 44.0
@@ -844,6 +882,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FWaveshare_S3_GT911.png?alt=media&token=3a975712-a96e-45a1-be3f-4bc07b26668b"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 216.58,
                 "heightMm": 135.36
@@ -894,6 +934,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FGuition_JC8012P4A1C_JD9365_GSL3680.png?alt=media&token=9645bdca-5248-47e5-8c3e-98df63aeb809"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 75.0,
                 "heightMm": 50.0
@@ -941,6 +983,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FTFT_3-5_ST7796_FT6336U_BLACK.png?alt=media&token=17e3a238-8116-447d-bcb9-46ab159370cc"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 155.0,
                 "heightMm": 87.0
@@ -988,6 +1032,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32PT_TFT_JD9165_7_GT911_AMARELO.png?alt=media&token=7b16aeaa-f3ab-4296-86e4-25854dbddc0a"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 58.0,
                 "heightMm": 48.0
@@ -1032,6 +1078,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32_TFT_ST7789_2-8_CST820_AMARELO.png?alt=media&token=ff9eb45e-9ef8-4857-a39e-caf2074424d1"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 93.6,
                 "heightMm": 56.16
@@ -1082,6 +1130,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FGuition_JC4880P443C_ST7701_GT911.png?alt=media&token=ebb048ed-4a7f-415e-ab6c-8bb6cda7bd10"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 155.0,
                 "heightMm": 87.0
@@ -1128,6 +1178,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2Fwaveshare_display.png?alt=media&token=f871491a-ddfb-4cc2-8a1c-6dafea4851f5"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 155.0,
                 "heightMm": 87.0
@@ -1176,6 +1228,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2Fevboard.png?alt=media&token=1364044d-cf92-4170-a4ae-ce5d1a6c5210"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 27.72,
                 "heightMm": 27.72
@@ -1222,6 +1276,8 @@
             "urlImage": "https://firebasestorage.googleapis.com/v0/b/apishopify-e8511.firebasestorage.app/o/devkit_boards%2FESP32_P4_EYE_ST7789_1-54.png?alt=media&token=06489c16-5866-4d70-9341-cc75b5842b4b"
         },
         {
+            "useExpand": false,
+            "expandType": "",
             "physicalSize": {
                 "widthMm": 58.0,
                 "heightMm": 48.0
